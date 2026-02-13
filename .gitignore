@@ -1,0 +1,14 @@
+# build outputs
+build/
+*.bin
+*.asc
+*.json
+*.log
+
+# editors
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store

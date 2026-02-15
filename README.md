@@ -1,5 +1,7 @@
 # CCD Timing Generator (IceBreaker iCE40)
 
+![iCEBreaker](images/icebreaker.jpg)
+
 This project generates CCD control timing signals on an **iCEBreaker (iCE40UP5K)**.
 Current tag: **v1.0-timing** (working **MCLK / ICG / SH**).
 
